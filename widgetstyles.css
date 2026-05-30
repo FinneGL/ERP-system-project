@@ -1,0 +1,22 @@
+QWidget {
+    background-color: whitesmoke;
+    font-family: Monospaced, serif;
+    font-size: 20px;
+}
+
+QPushButton {
+    background-color: #1457ff;
+}
+
+#drawer-button, #jobs-button {
+    max-width: 150em;
+    color: white;
+}
+
+#drawer-wrapper {
+    background-color: lightblue;
+}
+
+#toggle-drawer-button {
+    color: white;
+}
